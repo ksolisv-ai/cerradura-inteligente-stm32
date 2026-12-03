@@ -1,0 +1,1 @@
+Cerradura electrónica inteligente desarrollada en C para STM32 Nucleo-L476RG (16 MHz, SysTick a 1 ms, teclado matricial 4x4, display de 4 dígitos HW-262, LED PA5 y USART2), integrada con interfaz gráfica en Python (interfaz.py), síntesis de voz, simulación de presencia y control remoto por Telegram con doble factor mediante palabra secreta.
